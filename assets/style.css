@@ -409,3 +409,6 @@ details a { color: var(--accent-d); font-weight: 700; }
 }
 
 .site-header.scrolled { box-shadow: 0 8px 24px -20px rgba(28, 27, 26, .6); }
+
+/* 앵커 이동 시 고정 헤더에 제목이 가리지 않게 */
+.section[id], h3[id] { scroll-margin-top: 84px; }

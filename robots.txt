@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bijko03.github.io/ppyororong-studio/sitemap.xml
