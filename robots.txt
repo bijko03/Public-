@@ -1,4 +1,35 @@
+# 뾰로롱 스튜디오 · Ppyororong Studio
+# 검색엔진과 AI 검색 모두에 열어 둡니다.
+
 User-agent: *
+Allow: /
+
+# ── AI 검색·사용자 요청 수집기 (답변 인용 목적) ──────────
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 Sitemap: https://bijko03.github.io/ppyororong-studio/sitemap.xml

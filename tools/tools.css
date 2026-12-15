@@ -200,7 +200,39 @@ table.tape td.neg { color: #ff9070; }
 
 @media (max-width: 720px) {
   .tools-hero { padding: 30px 0 22px; }
-  .tool-tabs { top: 60px; }
+  /* 고정 헤더 높이(.header-inner 68px)와 같은 값이어야 탭이 헤더 밑으로 숨지 않는다 */
+  .tool-tabs { top: 68px; }
+  .tool-tab { font-size: 13.5px; padding: 11px 6px; }
+  .tool-tab span { font-size: 10.5px; }
   .panel { padding: 19px; }
   .cta { padding: 20px 18px; }
 }
+
+/* 사파리 iOS: 주소창 축소 시 sticky 기준이 흘들리지 않게 */
+@supports (-webkit-touch-callout: none) {
+  .tool-tabs { position: -webkit-sticky; }
+}
+
+/* ── FAQ ──────────────────────────────────────────────── */
+.tools-faq {
+  margin-top: 44px; padding: 26px 24px;
+  background: var(--paper-2); border: 1px solid var(--line); border-radius: 16px;
+}
+.tools-faq h2 { font-size: clamp(19px, 2.6vw, 24px); letter-spacing: -.035em; margin: 6px 0 16px; }
+.tools-faq details {
+  border-top: 1px solid var(--line); padding: 14px 0 2px;
+}
+.tools-faq details:first-of-type { border-top: 0; }
+.tools-faq summary {
+  cursor: pointer; font-size: 14.5px; font-weight: 800; letter-spacing: -.02em;
+  color: var(--ink); list-style: none; display: flex; gap: 8px; align-items: flex-start;
+}
+.tools-faq summary::-webkit-details-marker { display: none; }
+.tools-faq summary::before {
+  content: "+"; flex: 0 0 auto; font-weight: 800; color: var(--accent);
+}
+.tools-faq details[open] summary::before { content: "–"; }
+.tools-faq p { margin-top: 8px; font-size: 13.5px; line-height: 1.65; color: var(--ink-2); }
+.tools-faq b { color: var(--ink); }
+.tools-faq code { font-size: 12.5px; background: var(--white); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+@media (max-width: 720px) { .tools-faq { padding: 20px 18px; } }
