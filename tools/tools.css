@@ -214,10 +214,10 @@ table.tape td.neg { color: #ff9070; }
 }
 
 /* ── FAQ ──────────────────────────────────────────────── */
+#faq { scroll-margin-top: 150px; }
 .tools-faq {
   margin-top: 44px; padding: 26px 24px;
   background: var(--paper-2); border: 1px solid var(--line); border-radius: 16px;
-  scroll-margin-top: 140px;
 }
 .tools-faq h2 { font-size: clamp(19px, 2.6vw, 24px); letter-spacing: -.035em; margin: 6px 0 16px; }
 .tools-faq details {
