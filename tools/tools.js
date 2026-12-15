@@ -156,7 +156,7 @@
     } else if (rec > 0 && rateNow < targetRate) {
       setStatus(mOut.status, "warn",
         "목표 " + Math.round(targetRate * 100) + "%에 못 미칩니다. 권장가 " + won(rec) +
-        "로 올리면 " + won(recNet) + " 남습니다.");
+        "으로 올리면 " + won(recNet) + " 남습니다.");
     } else if (rec === 0) {
       setStatus(mOut.status, "warn",
         "수수료율 + 목표 마진율이 100%를 넘습니다. 둘 중 하나를 낮춰 주세요.");
@@ -281,7 +281,7 @@
         Math.round((perhour / rate) * 100) + "%만 손에 남습니다.");
     } else {
       setStatus(qOut.status, "ok",
-        "시간당 " + won(perhour) + "이 남습니다. 견적가 " + won(base) + "로 부르세요.");
+        "시간당 " + won(perhour) + "이 남습니다. 견적가 " + won(base) + "으로 부르세요.");
     }
   }
 
