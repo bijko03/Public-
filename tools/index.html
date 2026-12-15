@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>무료 계산기 — 스마트스토어 역마진 방지 · 프리랜서 견적 | 뾰로롱 스튜디오</title>
-<meta name="description" content="공급가·배송비·수수료·광고비를 넣으면 권장 판매가와 순수익을 바로 계산합니다. 프리랜서 견적은 플랫폼 수수료·부가세·원천징수까지 반영한 실수령액으로 확인하세요. 설치·회원가입 없이 무료.">
-<meta property="og:title" content="무료 계산기 2종 — 역마진 방지 · 외주 견적">
-<meta property="og:description" content="팔수록 남는 게 없는 가격인지 3초 만에 확인. 스마트스토어 마진 계산기 + 프리랜서 실수령 계산기.">
+<title>무료 계산기 — 연봉 실수령 · 스마트스토어 역마진 방지 · 프리랜서 견적 | 뾰로롱 스튜디오</title>
+<meta name="description" content="연봉을 넣으면 4대보험·소득세를 뺀 월 실수령액이 바로 나옵니다. 공급가·배송비·수수료·광고비를 넣으면 권장 판매가와 순수익, 프리랜서 견적은 수수료·부가세·원천징수까지 반영한 실수령액으로 확인하세요. 설치·회원가입 없이 무료.">
+<meta property="og:title" content="무료 계산기 3종 — 연봉 실수령 · 역마진 방지 · 외주 견적">
+<meta property="og:description" content="월급 350만 원이 통장에 얼마로 들어오는지 3초 만에 확인. 연봉 실수령 계산기 + 스마트스토어 마진 계산기 + 프리랜서 실수령 계산기.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bijko03.github.io/ppyororong-studio/tools/">
 <meta property="og:image" content="https://bijko03.github.io/ppyororong-studio/assets/og.png">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="tools.css">
 </head>
 <body>
-<a class="skip" href="#margin">계산기로 바로 가기</a>
+<a class="skip" href="#salary">계산기로 바로 가기</a>
 
 <header class="site-header" id="top">
   <div class="wrap header-inner">
@@ -30,6 +30,7 @@
       <span class="brand-name">뾰로롱<span class="brand-sub">도구함</span></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a href="#salary">연봉 실수령</a>
       <a href="#margin">역마진 계산기</a>
       <a href="#quote">견적 계산기</a>
       <a href="../index.html#free">무료 자료</a>
@@ -43,10 +44,10 @@
 
   <section class="tools-hero">
     <p class="eyebrow"><span class="dot"></span>Free tools · 설치 없이 브라우저에서</p>
-    <h1>팔수록 남는 게 없는 가격,<br><em>여기서 먼저 확인</em>하세요.</h1>
+    <h1>통장에 들어오는 돈,<br><em>여기서 먼저 확인</em>하세요.</h1>
     <p class="tools-lede">
-      판매가는 감으로 정하는 게 아니라 계산해서 정하는 겁니다.
-      공급가·배송비·수수료·광고비를 넣으면 <strong>권장 판매가와 통장에 남는 돈</strong>이 바로 나옵니다.
+      월급은 세전으로 협상하고 생활은 세후로 합니다. 연봉을 넣으면 <strong>4대보험·소득세를 뺀 월 실수령액</strong>이,
+      공급가·배송비·수수료·광고비를 넣으면 권장 판매가와 통장에 남는 돈이 바로 나옵니다.
       견적도 마찬가지 — 수수료와 세금을 떼고 나서 내 손에 얼마가 남는지 먼저 보고 부르세요.
     </p>
     <div class="tools-badges">
@@ -59,16 +60,189 @@
 
   <!-- 탭 -->
   <div class="tool-tabs" role="tablist" aria-label="계산기 선택">
-    <button class="tool-tab" id="tab-margin" role="tab" aria-selected="true" aria-controls="panel-margin" data-target="panel-margin">
-      ① 역마진 방지<span>스마트스토어 · 위탁판매</span>
+    <button class="tool-tab" id="tab-salary" role="tab" aria-selected="true" aria-controls="panel-salary" data-target="panel-salary">
+      ① 연봉 실수령<span>직장인 · 이직 협상</span>
+    </button>
+    <button class="tool-tab" id="tab-margin" role="tab" aria-selected="false" aria-controls="panel-margin" data-target="panel-margin" tabindex="-1">
+      ② 역마진 방지<span>스마트스토어 · 위탁판매</span>
     </button>
     <button class="tool-tab" id="tab-quote" role="tab" aria-selected="false" aria-controls="panel-quote" data-target="panel-quote" tabindex="-1">
-      ② 외주 견적<span>프리랜서 · 1인 사업</span>
+      ③ 외주 견적<span>프리랜서 · 1인 사업</span>
     </button>
   </div>
 
+  <!-- ═══════════════ ① 연봉 실수령 계산기 ═══════════════ -->
+  <section class="tool-panel" id="panel-salary" role="tabpanel" aria-labelledby="tab-salary">
+    <div class="tool-grid">
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>연봉 넣기</h2>
+          <p>원 단위 · 세전 연봉</p>
+        </div>
+
+        <div class="field">
+          <label for="s-pay">연봉 <span class="hint">(세전 · 계약서의 총급여)</span></label>
+          <div class="input-wrap">
+            <input type="number" id="s-pay" min="0" step="1000000" value="42000000" inputmode="numeric">
+            <span class="unit">원</span>
+          </div>
+          <div class="chips" data-chip-group="s-pay">
+            <button type="button" class="chip" data-value="36000000" aria-pressed="false">3,600만</button>
+            <button type="button" class="chip" data-value="42000000" aria-pressed="true">4,200만</button>
+            <button type="button" class="chip" data-value="50000000" aria-pressed="false">5,000만</button>
+            <button type="button" class="chip" data-value="60000000" aria-pressed="false">6,000만</button>
+          </div>
+          <span class="hint">월급 350만 원이면 연봉 4,200만 원입니다.</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="s-nontax">비과세 월액 <span class="hint">(식대 등)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="s-nontax" min="0" step="10000" value="200000" inputmode="numeric">
+              <span class="unit">원</span>
+            </div>
+            <span class="hint">식대 비과세 한도는 월 20만 원입니다. 없으면 0.</span>
+          </div>
+          <div class="field">
+            <label for="s-dep">부양가족 수 <span class="hint">(본인 포함)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="s-dep" min="1" step="1" value="1" inputmode="numeric">
+              <span class="unit">명</span>
+            </div>
+            <span class="hint">본인 1 + 배우자 + 자녀 + 부양 부모.</span>
+          </div>
+        </div>
+
+        <div class="result-actions" style="margin-top:18px">
+          <button type="button" class="chip" id="s-reset">처음 값으로</button>
+        </div>
+      </div>
+
+      <div class="panel result">
+        <div class="panel-head">
+          <h2>계산 결과</h2>
+          <p>입력하면 바로 바뀝니다</p>
+        </div>
+
+        <div class="big">
+          <span class="k" id="s-big-k">매달 통장에 들어오는 돈</span>
+          <span class="v" id="s-net">—</span>
+        </div>
+
+        <div class="status" id="s-status" role="status">
+          <span class="ico" aria-hidden="true">•</span>
+          <span id="s-status-text">연봉을 넣어 주세요.</span>
+        </div>
+
+        <div class="rows">
+          <div class="row">
+            <span class="k">월 총급여<b>세전 · 연봉 ÷ 12</b></span>
+            <span class="v" id="s-gross">—</span>
+          </div>
+          <div class="row">
+            <span class="k">국민연금<b id="s-pen-label">과세급여의 4.5%</b></span>
+            <span class="v minus" id="s-pen">—</span>
+          </div>
+          <div class="row">
+            <span class="k">건강보험<b id="s-hi-label">과세급여의 3.545%</b></span>
+            <span class="v minus" id="s-hi">—</span>
+          </div>
+          <div class="row">
+            <span class="k">장기요양보험<b>건강보험료의 12.95%</b></span>
+            <span class="v minus" id="s-lt">—</span>
+          </div>
+          <div class="row">
+            <span class="k">고용보험<b>과세급여의 0.9%</b></span>
+            <span class="v minus" id="s-ei">—</span>
+          </div>
+          <div class="row">
+            <span class="k">소득세 + 지방소득세<b>연간 결정세액 ÷ 12</b></span>
+            <span class="v minus" id="s-tax">—</span>
+          </div>
+          <div class="row total">
+            <span class="k">한 달 공제 합계<b id="s-ded-label">공제율 —</b></span>
+            <span class="v minus" id="s-ded">—</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <p class="table-title">연봉별 월 실수령 (부양가족 수는 위 값 기준)</p>
+          <table class="tape" id="s-tape">
+            <thead>
+              <tr><th>연봉</th><th>월 총급여</th><th>공제</th><th>월 실수령</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="mini-btn" id="s-copy">결과 복사</button>
+        </div>
+        <p class="result-note">
+          소득세는 근로소득공제·인적공제·연금보험료공제·근로소득세액공제만 반영한 근사치입니다.
+          연말정산 결과, 회사 규정, 부양가족·카드 공제에 따라 실제 급여명세서와 차이가 날 수 있습니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="cta-tag">매달 보고 싶다면</p>
+      <h3>실수령액은 매달 똑같지 않습니다</h3>
+      <p>
+        상여·성과급이 있는 달, 연말정산이 끝난 달에는 공제액이 달라집니다.
+        연봉·비과세·부양가족을 한 번 넣어 두면 월 실수령과 퇴직금·대출이자까지 한 파일에서 계산하는 세트가 있습니다.
+      </p>
+      <div class="cta-links">
+        <a class="cta-link primary" href="https://ctee.kr/place/ppyororong" target="_blank" rel="noopener">
+          <b>크티 뾰로롱</b>
+          <span>연봉·실수령액·퇴직금·대출이자·전월세 계산기 엑셀</span>
+          <span class="go">열기 →</span>
+        </a>
+        <a class="cta-link" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">
+          <b>리틀리 링크 모음</b>
+          <span>템플릿·전자책·치트시트 전체 목록</span>
+          <span class="go">전체 보기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="howto">
+      <div>
+        <span class="num">01</span>
+        <b>비과세부터 확인</b>
+        <p>식대·차량유지비처럼 비과세로 잡힌 금액은 4대보험과 세금 계산에서 먼저 빠집니다. 명세서의 과세 대상 금액과 맞춰 보세요.</p>
+      </div>
+      <div>
+        <span class="num">02</span>
+        <b>부양가족은 본인 포함</b>
+        <p>1명(본인만)으로 두면 세금이 가장 많이 나옵니다. 배우자·자녀·부양 부모를 넣으면 소득세가 줄어듭니다.</p>
+      </div>
+      <div>
+        <span class="num">03</span>
+        <b>협상은 세전, 판단은 세후</b>
+        <p>연봉 100만 원 인상이 통장에 얼마로 남는지 먼저 보고 이직·협상 조건을 정하세요.</p>
+      </div>
+    </div>
+
+    <div class="formula">
+      <h3>계산식 (그대로 검산해 보세요)</h3>
+      <ul>
+        <li>과세급여(연) = <code>연봉 − 비과세 월액 × 12</code></li>
+        <li>4대보험(월) = <code>과세급여 ÷ 12 × (4.5% + 3.545% + 0.9%)</code> + <code>건강보험료 × 12.95%</code></li>
+        <li>소득세 = <code>(과세표준 × 세율 − 누진공제) − 근로소득세액공제</code>, 지방소득세 = <code>소득세 × 10%</code></li>
+        <li>월 실수령액 = <code>월 총급여 − 4대보험 − (소득세 + 지방소득세) ÷ 12</code></li>
+      </ul>
+    </div>
+    <p class="disclaimer">
+      ※ 요율은 2026년 기준 근로자 부담분(국민연금 4.5% · 건강보험 3.545% · 장기요양 건강보험료의 12.95% · 고용보험 0.9%)입니다.
+      실제 부과는 보수월액 상·하한, 회사별 정산, 연말정산에 따라 달라지며 이 계산기는 참고용입니다. 세무 판단은 세무사에게 확인하세요.
+    </p>
+  </section>
+
   <!-- ═══════════════ ① 역마진 계산기 ═══════════════ -->
-  <section class="tool-panel" id="panel-margin" role="tabpanel" aria-labelledby="tab-margin">
+  <section class="tool-panel" id="panel-margin" role="tabpanel" aria-labelledby="tab-margin" hidden>
     <div class="tool-grid">
 
       <div class="panel">

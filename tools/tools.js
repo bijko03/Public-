@@ -1,4 +1,4 @@
-// 뾰로롱 도구함 — 계산 2종. 전부 브라우저 안에서만 계산합니다(전송 없음).
+// 뾰로롱 도구함 — 계산 3종. 전부 브라우저 안에서만 계산합니다(전송 없음).
 (function () {
   "use strict";
 
@@ -31,9 +31,14 @@
       if (panel) panel.hidden = !on;
     });
     if (push) {
-      var hash = id === "panel-quote" ? "#quote" : "#margin";
+      var hash = id === "panel-quote" ? "#quote" : (id === "panel-salary" ? "#salary" : "#margin");
       if (history.replaceState) history.replaceState(null, "", hash);
     }
+  }
+  function panelFromHash(h) {
+    if (h === "#quote") return "panel-quote";
+    if (h === "#margin") return "panel-margin";
+    return "panel-salary";
   }
   tabs.forEach(function (t) {
     t.addEventListener("click", function () { selectTab(t.dataset.target, true); });
@@ -47,9 +52,9 @@
       }
     });
   });
-  selectTab(location.hash === "#quote" ? "panel-quote" : "panel-margin", false);
+  selectTab(panelFromHash(location.hash), false);
   window.addEventListener("hashchange", function () {
-    selectTab(location.hash === "#quote" ? "panel-quote" : "panel-margin", false);
+    selectTab(panelFromHash(location.hash), false);
   });
 
   /* ── 칩(요율 프리셋) ────────────────────────────────── */
@@ -71,6 +76,139 @@
     target.addEventListener("input", sync);
     sync();
   });
+
+  /* ═══════════════ ➊ 연봉 실수령 ═══════════════ */
+  var RATE_PEN = 0.045;      // 국민연금 근로자 부담
+  var RATE_HI = 0.03545;     // 건강보험 근로자 부담
+  var RATE_LTC = 0.1295;     // 장기요양 = 건강보험료의 12.95%
+  var RATE_EI = 0.009;       // 고용보험 근로자 부담
+
+  function laborDed(g) {
+    if (g <= 5000000) return g * 0.7;
+    if (g <= 15000000) return 3500000 + (g - 5000000) * 0.4;
+    if (g <= 45000000) return 7500000 + (g - 15000000) * 0.15;
+    if (g <= 100000000) return 12000000 + (g - 45000000) * 0.05;
+    return 14750000 + (g - 100000000) * 0.02;
+  }
+  function incomeTax(t) {
+    if (t <= 14000000) return t * 0.06;
+    if (t <= 50000000) return t * 0.15 - 1260000;
+    if (t <= 88000000) return t * 0.24 - 5760000;
+    if (t <= 150000000) return t * 0.35 - 15440000;
+    if (t <= 300000000) return t * 0.38 - 19940000;
+    if (t <= 500000000) return t * 0.4 - 25940000;
+    if (t <= 1000000000) return t * 0.42 - 35940000;
+    return t * 0.45 - 65940000;
+  }
+  function taxCredit(tax) {
+    if (tax <= 1300000) return tax * 0.55;
+    return Math.min(715000 + (tax - 1300000) * 0.3, 740000);
+  }
+  function salaryCalc(sal, nontaxMonth, dep) {
+    var taxableYear = Math.max(0, sal - nontaxMonth * 12);
+    var ded = laborDed(taxableYear);
+    var penYear = taxableYear * RATE_PEN;
+    var base = Math.max(0, taxableYear - ded - 1500000 * dep - penYear);
+    var tax = incomeTax(base);
+    var decided = Math.max(0, tax - taxCredit(tax));
+    var local = decided * 0.1;
+    var monthlyTaxable = taxableYear / 12;
+    var pen = monthlyTaxable * RATE_PEN;
+    var hi = monthlyTaxable * RATE_HI;
+    var lt = hi * RATE_LTC;
+    var ei = monthlyTaxable * RATE_EI;
+    var insurance = pen + hi + lt + ei;
+    var taxMonth = (decided + local) / 12;
+    var grossMonth = sal / 12;
+    var dedMonth = insurance + taxMonth;
+    return {
+      grossMonth: grossMonth, pen: pen, hi: hi, lt: lt, ei: ei, insurance: insurance,
+      taxMonth: taxMonth, dedMonth: dedMonth, net: grossMonth - dedMonth,
+      taxYear: decided + local
+    };
+  }
+
+  var s = {
+    pay: document.getElementById("s-pay"),
+    nontax: document.getElementById("s-nontax"),
+    dep: document.getElementById("s-dep")
+  };
+  var sOut = {
+    net: document.getElementById("s-net"),
+    status: document.getElementById("s-status"),
+    gross: document.getElementById("s-gross"),
+    pen: document.getElementById("s-pen"),
+    hi: document.getElementById("s-hi"),
+    lt: document.getElementById("s-lt"),
+    ei: document.getElementById("s-ei"),
+    tax: document.getElementById("s-tax"),
+    ded: document.getElementById("s-ded"),
+    dedLabel: document.getElementById("s-ded-label"),
+    tape: document.querySelector("#s-tape tbody")
+  };
+  var salaryDefaults = { pay: 42000000, nontax: 200000, dep: 1 };
+  var TAPE_PAYS = [36000000, 42000000, 50000000, 60000000, 80000000];
+
+  function minusWon(n) { return n > 0 ? "-" + won(n) : "—"; }
+
+  function calcSalary() {
+    var sal = num(s.pay);
+    var nontax = num(s.nontax);
+    var dep = Math.max(1, Math.round(num(s.dep) || 1));
+
+    if (sal <= 0) {
+      ["net", "gross", "pen", "hi", "lt", "ei", "tax", "ded"].forEach(function (k) { sOut[k].textContent = "—"; });
+      sOut.dedLabel.textContent = "공제율 —";
+      setStatus(sOut.status, "", "연봉을 넣으면 4대보험·소득세를 뺀 실수령액이 나옵니다.");
+      sOut.tape.innerHTML = "";
+      return;
+    }
+
+    var r = salaryCalc(sal, nontax, dep);
+    sOut.net.textContent = won(r.net);
+    sOut.gross.textContent = won(r.grossMonth);
+    sOut.pen.textContent = minusWon(r.pen);
+    sOut.hi.textContent = minusWon(r.hi);
+    sOut.lt.textContent = minusWon(r.lt);
+    sOut.ei.textContent = minusWon(r.ei);
+    sOut.tax.textContent = minusWon(r.taxMonth);
+    sOut.ded.textContent = minusWon(r.dedMonth);
+
+    var dedRate = r.grossMonth > 0 ? r.dedMonth / r.grossMonth : 0;
+    sOut.dedLabel.textContent = "공제율 " + pct(dedRate) + " · 연 " + won(r.taxYear) + " 소득세";
+    setStatus(sOut.status, dedRate > 0.2 ? "warn" : "ok",
+      "월 " + won(r.grossMonth) + " 중 " + won(r.dedMonth) + "(" + pct(dedRate) + ")이 빠지고 " +
+      won(r.net) + "이 통장에 들어옵니다.");
+
+    sOut.tape.innerHTML = TAPE_PAYS.map(function (p) {
+      var x = salaryCalc(p, nontax, dep);
+      var rate = x.grossMonth > 0 ? x.dedMonth / x.grossMonth : 0;
+      var strong = p === sal ? ' style="font-weight:800"' : "";
+      return "<tr" + strong + "><td>" + Math.round(p / 10000).toLocaleString("ko-KR") + "만</td><td>" + won(x.grossMonth) +
+        "</td><td>-" + Math.round(x.dedMonth).toLocaleString("ko-KR") + "</td><td>" + won(x.net) + "</td></tr>";
+    }).join("");
+  }
+
+  Object.keys(s).forEach(function (k) { s[k].addEventListener("input", calcSalary); });
+  document.getElementById("s-reset").addEventListener("click", function () {
+    s.pay.value = salaryDefaults.pay;
+    s.nontax.value = salaryDefaults.nontax;
+    s.dep.value = salaryDefaults.dep;
+    s.pay.dispatchEvent(new Event("input", { bubbles: true }));
+    calcSalary();
+  });
+  document.getElementById("s-copy").addEventListener("click", function () {
+    var text = [
+      "[뾰로롱 스튜디오 · 연봉 실수령]",
+      "연봉 " + won(num(s.pay)) + " · 비과세 월 " + won(num(s.nontax)) + " · 부양가족 " + Math.max(1, Math.round(num(s.dep) || 1)) + "명",
+      "월 총급여 " + sOut.gross.textContent + " → 4대보험 " + won(salaryCalc(num(s.pay), num(s.nontax), Math.max(1, Math.round(num(s.dep) || 1))).insurance) +
+        " + 세금 " + sOut.tax.textContent,
+      "월 실수령 " + sOut.net.textContent + " (" + sOut.dedLabel.textContent + ")",
+      "https://bijko03.github.io/ppyororong-studio/tools/#salary"
+    ].join("\n");
+    copyText(text, this);
+  });
+  calcSalary();
 
   /* ═══════════════ ① 역마진 방지 ═══════════════ */
   var m = {
