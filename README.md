@@ -13,9 +13,20 @@ GitHub Pages로 무료 호스팅하며, 이 저장소에는 **랜딩 페이지�
 index.html                                   랜딩 페이지 (국문 + 글로벌 섹션)
 assets/style.css                             스타일
 assets/app.js                                스크롤 등장·헤더 상태 (없어도 동작)
+tools/index.html                             무료 계산기 2종 (역마진 방지 · 외주 견적)
+tools/tools.css                              계산기 화면 스타일
+tools/tools.js                               계산 로직 (전부 브라우저 안에서, 전송 없음)
 free/2027-monthly-budget-goal-lite-KR.xlsx   무료 배포 — 2027 월간 목표·가계부 라이트
 free/excel-shortcuts-functions-10-KR.pdf     무료 배포 — 실무 단축키·필수 함수 10선 (6쪽)
 ```
+
+## 무료 계산기 (`tools/`)
+
+- 주소: https://bijko03.github.io/ppyororong-studio/tools/
+- ① 역마진 방지 계산기 — 공급가·배송비·수수료·광고비·목표 마진율 → 권장 판매가·손익분기·남는 돈·역마진 경고
+- ② 외주 견적 계산기 — 시간·시급·플랫폼 수수료·부가세·원천징수 → 실수령액, 목표 실수령 역산
+- 요율 기본값(스마트스토어 5.95%, 플랫폼 20%, 원천징수 3.3%)은 입력칸에서 바로 바꿀 수 있습니다.
+- 각 계산기 하단 CTA → 스마트스토어·크티·리틀리. 새 판매 채널을 열면 `tools/index.html`의 `.cta-links`에 추가합니다.
 
 ## 무료 파일을 다시 만들 때
 

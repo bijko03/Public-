@@ -408,6 +408,33 @@ details a { color: var(--accent-d); font-weight: 700; }
   h1 { letter-spacing: -.04em; }
 }
 
+/* ── 무료 계산기 밴드 ────────────────────────────────── */
+.tools-band { background: var(--ink); color: var(--white); }
+.band-inner { display: grid; grid-template-columns: .92fr 1.08fr; gap: 44px; align-items: center; }
+.band-copy .eyebrow { color: rgba(255,255,255,.6); }
+.band-copy h2 { color: var(--white); font-size: clamp(27px, 3.3vw, 40px); letter-spacing: -.04em; }
+.band-copy .section-desc { color: rgba(255,255,255,.72); }
+.band-copy .section-desc strong { color: var(--white); box-shadow: inset 0 -8px 0 rgba(226,96,58,.35); }
+.band-copy .btn { margin-top: 24px; }
+.band-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.band-cards a {
+  display: grid; gap: 6px; align-content: start;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14);
+  border-radius: 14px; padding: 20px;
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.band-cards a:hover { background: rgba(255,255,255,.12); border-color: var(--accent); transform: translateY(-3px); }
+.band-cards em { font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .1em; color: #ffb59c; }
+.band-cards b { font-size: 15px; font-weight: 800; letter-spacing: -.02em; color: var(--white); }
+.band-cards span { font-size: 12.5px; color: rgba(255,255,255,.6); line-height: 1.55; }
+
+@media (max-width: 980px) {
+  .band-inner { grid-template-columns: 1fr; gap: 30px; }
+}
+@media (max-width: 560px) {
+  .band-cards { grid-template-columns: 1fr; }
+}
+
 .site-header.scrolled { box-shadow: 0 8px 24px -20px rgba(28, 27, 26, .6); }
 
 /* 앵커 이동 시 고정 헤더에 제목이 가리지 않게 */

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 계산기 — 스마트스토어 역마진 방지 · 프리랜서 견적 | 뾰로롱 스튜디오</title>
+<meta name="description" content="공급가·배송비·수수료·광고비를 넣으면 권장 판매가와 순수익을 바로 계산합니다. 프리랜서 견적은 플랫폼 수수료·부가세·원천징수까지 반영한 실수령액으로 확인하세요. 설치·회원가입 없이 무료.">
+<meta property="og:title" content="무료 계산기 2종 — 역마진 방지 · 외주 견적">
+<meta property="og:description" content="팔수록 남는 게 없는 가격인지 3초 만에 확인. 스마트스토어 마진 계산기 + 프리랜서 실수령 계산기.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bijko03.github.io/ppyororong-studio/tools/">
+<meta property="og:image" content="https://bijko03.github.io/ppyororong-studio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1b1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c1b1a'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23e2603a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="tools.css">
+</head>
+<body>
+<a class="skip" href="#margin">계산기로 바로 가기</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="뾰로롱 스튜디오 홈">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">뾰로롱<span class="brand-sub">도구함</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#margin">역마진 계산기</a>
+      <a href="#quote">견적 계산기</a>
+      <a href="../index.html#free">무료 자료</a>
+      <a href="../index.html#products">디지털 상품</a>
+    </nav>
+    <a class="btn btn-ink btn-sm header-cta" href="../index.html#products">상품 보기</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="tools-hero">
+    <p class="eyebrow"><span class="dot"></span>Free tools · 설치 없이 브라우저에서</p>
+    <h1>팔수록 남는 게 없는 가격,<br><em>여기서 먼저 확인</em>하세요.</h1>
+    <p class="tools-lede">
+      판매가는 감으로 정하는 게 아니라 계산해서 정하는 겁니다.
+      공급가·배송비·수수료·광고비를 넣으면 <strong>권장 판매가와 통장에 남는 돈</strong>이 바로 나옵니다.
+      견적도 마찬가지 — 수수료와 세금을 떼고 나서 내 손에 얼마가 남는지 먼저 보고 부르세요.
+    </p>
+    <div class="tools-badges">
+      <span class="tools-badge">회원가입 없음</span>
+      <span class="tools-badge">입력값은 브라우저 밖으로 안 나감</span>
+      <span class="tools-badge">휴대폰에서도 그대로</span>
+      <span class="tools-badge">2026년 기준 요율로 직접 수정 가능</span>
+    </div>
+  </section>
+
+  <!-- 탭 -->
+  <div class="tool-tabs" role="tablist" aria-label="계산기 선택">
+    <button class="tool-tab" id="tab-margin" role="tab" aria-selected="true" aria-controls="panel-margin" data-target="panel-margin">
+      ① 역마진 방지<span>스마트스토어 · 위탁판매</span>
+    </button>
+    <button class="tool-tab" id="tab-quote" role="tab" aria-selected="false" aria-controls="panel-quote" data-target="panel-quote" tabindex="-1">
+      ② 외주 견적<span>프리랜서 · 1인 사업</span>
+    </button>
+  </div>
+
+  <!-- ═══════════════ ① 역마진 계산기 ═══════════════ -->
+  <section class="tool-panel" id="panel-margin" role="tabpanel" aria-labelledby="tab-margin">
+    <div class="tool-grid">
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>내 상품 숫자 넣기</h2>
+          <p>원 단위 · 소수점 OK</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="m-supply">공급가 <span class="hint">(매입가, 부가세 포함 결제가)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="m-supply" min="0" step="100" value="12000" inputmode="numeric">
+              <span class="unit">원</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="m-ship">배송비 <span class="hint">(내가 부담하는 금액)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="m-ship" min="0" step="100" value="3000" inputmode="numeric">
+              <span class="unit">원</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="m-fee">마켓 수수료율</label>
+          <div class="input-wrap">
+            <input type="number" id="m-fee" min="0" max="99" step="0.01" value="5.95" inputmode="decimal">
+            <span class="unit">%</span>
+          </div>
+          <div class="chips" data-chip-group="m-fee">
+            <button type="button" class="chip" data-value="5.95" aria-pressed="true">스마트스토어 5.95%</button>
+            <button type="button" class="chip" data-value="10.8" aria-pressed="false">쿠팡 10.8%</button>
+            <button type="button" class="chip" data-value="0" aria-pressed="false">직접 판매 0%</button>
+          </div>
+          <span class="hint">결제수수료·매출연동수수료를 합친 대략치입니다. 실제 청구서의 요율로 바꿔 넣으세요.</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="m-ad">건당 광고비 <span class="hint">(판매 1건당)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="m-ad" min="0" step="100" value="800" inputmode="numeric">
+              <span class="unit">원</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="m-target">목표 마진율</label>
+            <div class="input-wrap">
+              <input type="number" id="m-target" min="0" max="95" step="1" value="20" inputmode="numeric">
+              <span class="unit">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="m-price">지금 팔고 있는 판매가 <span class="hint">(역마진인지 확인)</span></label>
+          <div class="input-wrap">
+            <input type="number" id="m-price" min="0" step="100" value="19900" inputmode="numeric">
+            <span class="unit">원</span>
+          </div>
+        </div>
+
+        <div class="result-actions" style="margin-top:18px">
+          <button type="button" class="chip" id="m-reset">처음 값으로</button>
+        </div>
+      </div>
+
+      <div class="panel result">
+        <div class="panel-head">
+          <h2>계산 결과</h2>
+          <p>입력하면 바로 바뀝니다</p>
+        </div>
+
+        <div class="big">
+          <span class="k" id="m-big-k">한 개 팔면 남는 돈</span>
+          <span class="v" id="m-net">—</span>
+        </div>
+
+        <div class="status" id="m-status" role="status">
+          <span class="ico" aria-hidden="true">•</span>
+          <span id="m-status-text">숫자를 넣어 주세요.</span>
+        </div>
+
+        <div class="rows">
+          <div class="row">
+            <span class="k">권장 판매가<b>목표 마진율을 지키는 가격 · 100원 올림</b></span>
+            <span class="v" id="m-rec">—</span>
+          </div>
+          <div class="row">
+            <span class="k">손익분기 판매가<b>이 아래로 팔면 무조건 손해</b></span>
+            <span class="v" id="m-be">—</span>
+          </div>
+          <div class="row">
+            <span class="k">원가 합계<b>공급가 + 배송비 + 광고비</b></span>
+            <span class="v" id="m-cost">—</span>
+          </div>
+          <div class="row">
+            <span class="k">팔면 떼이는 수수료<b id="m-fee-label">판매가의 5.95%</b></span>
+            <span class="v minus" id="m-feeamt">—</span>
+          </div>
+          <div class="row total">
+            <span class="k">지금 판매가 기준 마진율</span>
+            <span class="v" id="m-rate">—</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <p class="table-title">가격대별로 남는 돈</p>
+          <table class="tape" id="m-tape">
+            <thead>
+              <tr><th>판매가</th><th>수수료</th><th>남는 돈</th><th>마진율</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="mini-btn" id="m-copy">결과 복사</button>
+        </div>
+        <p class="result-note">
+          수수료는 판매가 기준으로 계산합니다. 배송비를 손님이 내는 구조라면 배송비 칸을 0으로 두고,
+          수수료가 배송비까지 포함해 부과되는 채널이라면 실제 청구서와 차이가 날 수 있습니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="cta-tag">여기서 끝내지 마세요</p>
+      <h3>이 계산, 매달 표로 돌려 두면 가격을 안 헷갈립니다</h3>
+      <p>
+        상품이 다섯 개만 넘어가도 엑셀에서 같은 계산을 반복하게 됩니다.
+        공급가만 바꿔 넣으면 판매가·마진율·역마진 경고가 자동으로 붙는 세트를 만들어 두었습니다.
+      </p>
+      <div class="cta-links">
+        <a class="cta-link primary" href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">
+          <b>이쓰리 랩 스마트스토어</b>
+          <span>역마진 방지 계산기 &amp; 마진 20% 시뮬레이터 엑셀 세트 · 4,900원</span>
+          <span class="go">스토어 열기 →</span>
+        </a>
+        <a class="cta-link" href="https://ctee.kr/place/ppyororong" target="_blank" rel="noopener">
+          <b>크티 엑셀·PDF 풀팩</b>
+          <span>엑셀 템플릿과 실무 PDF를 한 번에 받는 묶음</span>
+          <span class="go">풀팩 보기 →</span>
+        </a>
+        <a class="cta-link" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">
+          <b>리틀리 링크 모음</b>
+          <span>지금 판매 중인 템플릿·전자책·외주 전체 목록</span>
+          <span class="go">전체 보기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="howto">
+      <div>
+        <span class="num">01</span>
+        <b>공급가부터 정확히</b>
+        <p>부가세 포함해 실제로 결제되는 금액을 넣으세요. 배송비를 내가 부담하면 그것도 원가입니다.</p>
+      </div>
+      <div>
+        <span class="num">02</span>
+        <b>수수료는 청구서 기준</b>
+        <p>채널마다, 등급마다 다릅니다. 정산서에 찍힌 실효 요율을 넣으면 가장 정확합니다.</p>
+      </div>
+      <div>
+        <span class="num">03</span>
+        <b>광고비는 건당으로</b>
+        <p>월 광고비 ÷ 월 판매량으로 나눠 넣으세요. 광고를 켠 뒤 손해가 나는 경우가 대부분 여기서 갈립니다.</p>
+      </div>
+    </div>
+
+    <div class="formula">
+      <h3>계산식 (그대로 검산해 보세요)</h3>
+      <ul>
+        <li>원가 = <code>공급가 + 배송비 + 건당 광고비</code></li>
+        <li>손익분기 판매가 = <code>원가 ÷ (1 − 수수료율)</code></li>
+        <li>권장 판매가 = <code>원가 ÷ (1 − 수수료율 − 목표 마진율)</code>, 100원 단위 올림</li>
+        <li>남는 돈 = <code>판매가 − 수수료 − 원가</code> (수수료 = 판매가 × 수수료율)</li>
+      </ul>
+    </div>
+    <p class="disclaimer">
+      ※ 이 계산기는 참고용입니다. 실제 정산에서는 부가세, 쿠폰·할인 부담, 반품·교환 비용, 포인트 적립, 채널별 등급 요율이 더해지거나 빠집니다.
+      판매가를 확정하기 전에 해당 채널의 정산 내역과 한 번 맞춰 보세요.
+    </p>
+  </section>
+
+  <!-- ═══════════════ ② 견적 계산기 ═══════════════ -->
+  <section class="tool-panel" id="panel-quote" role="tabpanel" aria-labelledby="tab-quote" hidden>
+    <div class="tool-grid">
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>작업 조건 넣기</h2>
+          <p>원 단위 · 시간은 소수점 OK</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="q-hours">작업 시간 <span class="hint">(실제로 걸리는 시간)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="q-hours" min="0" step="0.5" value="12" inputmode="decimal">
+              <span class="unit">시간</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-rate">내 시급 <span class="hint">(최소 받아야 하는 금액)</span></label>
+            <div class="input-wrap">
+              <input type="number" id="q-rate" min="0" step="1000" value="30000" inputmode="numeric">
+              <span class="unit">원</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="q-fee">플랫폼 수수료율</label>
+          <div class="input-wrap">
+            <input type="number" id="q-fee" min="0" max="95" step="0.1" value="20" inputmode="decimal">
+            <span class="unit">%</span>
+          </div>
+          <div class="chips" data-chip-group="q-fee">
+            <button type="button" class="chip" data-value="20" aria-pressed="true">크몽 20%</button>
+            <button type="button" class="chip" data-value="10" aria-pressed="false">10%</button>
+            <button type="button" class="chip" data-value="0" aria-pressed="false">직접 계약 0%</button>
+          </div>
+          <span class="hint">플랫폼마다 다르고 등급·카테고리에 따라 달라집니다. 계약서에 적힌 요율로 바꿔 넣으세요.</span>
+        </div>
+
+        <label class="check" for="q-vat">
+          <input type="checkbox" id="q-vat" checked>
+          <span>부가세 10%를 따로 청구<small>일반과세자·세금계산서 발행 기준. 간이과세자·면세면 해제하세요.</small></span>
+        </label>
+
+        <label class="check" for="q-wh">
+          <input type="checkbox" id="q-wh" checked>
+          <span>원천징수 3.3% 반영<small>사업소득으로 지급받을 때(프리랜서·개인사업자). 3.3%는 다음 해에 정산됩니다.</small></span>
+        </label>
+
+        <div class="field">
+          <label for="q-goal">이번 달 목표 실수령액 <span class="hint">(선택 · 견적가를 역산)</span></label>
+          <div class="input-wrap">
+            <input type="number" id="q-goal" min="0" step="10000" value="0" inputmode="numeric">
+            <span class="unit">원</span>
+          </div>
+          <span class="hint">0이면 역산하지 않습니다. 예: 100만 원을 손에 쥐려면 얼마를 불러야 하는지.</span>
+        </div>
+
+        <div class="result-actions" style="margin-top:18px">
+          <button type="button" class="chip" id="q-reset">처음 값으로</button>
+        </div>
+      </div>
+
+      <div class="panel result">
+        <div class="panel-head">
+          <h2>계산 결과</h2>
+          <p>입력하면 바로 바뀝니다</p>
+        </div>
+
+        <div class="big">
+          <span class="k" id="q-big-k">세금·수수료 떼고 내 손에</span>
+          <span class="v" id="q-net">—</span>
+        </div>
+
+        <div class="status" id="q-status" role="status">
+          <span class="ico" aria-hidden="true">•</span>
+          <span id="q-status-text">숫자를 넣어 주세요.</span>
+        </div>
+
+        <div class="rows">
+          <div class="row">
+            <span class="k">불러야 하는 견적가<b>공급가액 · 세전</b></span>
+            <span class="v" id="q-base">—</span>
+          </div>
+          <div class="row">
+            <span class="k">부가세<b>10%</b></span>
+            <span class="v plus" id="q-vat-out">—</span>
+          </div>
+          <div class="row">
+            <span class="k">고객이 결제하는 금액<b>견적가 + 부가세</b></span>
+            <span class="v" id="q-total">—</span>
+          </div>
+          <div class="row">
+            <span class="k">플랫폼 수수료<b id="q-fee-label">견적가의 20%</b></span>
+            <span class="v minus" id="q-fee-amt">—</span>
+          </div>
+          <div class="row">
+            <span class="k">원천징수<b>3.3%</b></span>
+            <span class="v minus" id="q-wh-amt">—</span>
+          </div>
+          <div class="row">
+            <span class="k">시간당 실수령<b>일한 시간으로 나눈 값</b></span>
+            <span class="v" id="q-perhour">—</span>
+          </div>
+          <div class="row" id="q-goal-row" hidden>
+            <span class="k">목표 실수령을 위한 최소 견적가<b>공급가액 · 세전</b></span>
+            <span class="v" id="q-goal-out">—</span>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="mini-btn" id="q-copy">결과 복사</button>
+        </div>
+        <p class="result-note">
+          견적가를 시급 × 시간으로 잡았습니다. 자료 조사·수정·미팅처럼 일한 시간에 넣기 애매한 시간도
+          반드시 시간에 포함하세요. 빼고 부르면 그만큼 시급이 깎입니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="cta-tag">견적서까지 필요하다면</p>
+      <h3>부르는 금액보다 중요한 건, 남는 금액입니다</h3>
+      <p>
+        견적서·계약서·정산표를 매번 새로 만들지 마세요. 항목만 바꿔 쓰는 서식과
+        수수료·세금이 자동으로 빠지는 정산표를 묶어 두었습니다.
+      </p>
+      <div class="cta-links">
+        <a class="cta-link primary" href="https://ctee.kr/place/ppyororong" target="_blank" rel="noopener">
+          <b>크티 엑셀·PDF 풀팩</b>
+          <span>견적서·정산표·체크리스트를 한 번에 받는 묶음</span>
+          <span class="go">풀팩 보기 →</span>
+        </a>
+        <a class="cta-link" href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">
+          <b>이쓰리 랩 스마트스토어</b>
+          <span>1인 사업자 정산·마감 체크리스트와 계산 세트</span>
+          <span class="go">스토어 열기 →</span>
+        </a>
+        <a class="cta-link" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">
+          <b>리틀리 링크 모음</b>
+          <span>외주 문의·템플릿·전자책 전체 목록</span>
+          <span class="go">전체 보기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="howto">
+      <div>
+        <span class="num">01</span>
+        <b>시간을 부풀리지 말고, 빠뜨리지도 말고</b>
+        <p>미팅·수정·자료 정리까지 넣으세요. 실제로는 견적의 1.3배가 걸리는 경우가 흔합니다.</p>
+      </div>
+      <div>
+        <span class="num">02</span>
+        <b>수수료는 내가 부담</b>
+        <p>플랫폼 수수료는 고객이 내는 게 아니라 내 견적가에서 빠집니다. 견적가에 미리 얹어 두세요.</p>
+      </div>
+      <div>
+        <span class="num">03</span>
+        <b>부가세와 원천징수는 다릅니다</b>
+        <p>부가세는 고객에게 받아서 내는 돈, 원천징수는 내 돈에서 먼저 떼였다가 돌려받는 돈입니다.</p>
+      </div>
+    </div>
+
+    <div class="formula">
+      <h3>계산식 (그대로 검산해 보세요)</h3>
+      <ul>
+        <li>견적가 = <code>작업 시간 × 시급</code></li>
+        <li>플랫폼 수수료 = <code>견적가 × 수수료율</code></li>
+        <li>부가세 = <code>견적가 × 10%</code> (청구 시), 고객 결제액 = <code>견적가 + 부가세</code></li>
+        <li>원천징수 = <code>(견적가 + 부가세) × 3.3%</code></li>
+        <li>실수령액 = <code>견적가 + 부가세 − 플랫폼 수수료 − 원천징수</code></li>
+        <li>목표 실수령 역산 = <code>목표액 ÷ ((1 + 부가세율) × (1 − 3.3%) − 수수료율)</code></li>
+      </ul>
+    </div>
+    <p class="disclaimer">
+      ※ 이 계산기는 참고용입니다. 실제 세금은 과세 유형(일반·간이·면세), 소득 구간, 필요경비 인정 여부에 따라 달라집니다.
+      원천징수된 3.3%는 다음 해 5월 종합소득세 신고에서 정산됩니다. 세무 판단은 세무사에게 확인하세요.
+    </p>
+  </section>
+
+  <section class="cta" style="margin-top:40px">
+    <p class="cta-tag">다른 것도 있습니다</p>
+    <h3>계산기 말고, 바로 쓰는 파일이 필요하면</h3>
+    <p>
+      가계부 템플릿과 실무 단축키·함수 PDF는 회원가입 없이 내려받습니다.
+      숫자만 넣으면 표와 대시보드가 알아서 붙는 파일들입니다.
+    </p>
+    <div class="cta-links">
+      <a class="cta-link" href="../index.html#free">
+        <b>무료 템플릿 2종</b>
+        <span>2027 월간 목표·가계부 라이트 (xlsx), 단축키·함수 10선 (pdf)</span>
+        <span class="go">무료로 받기 →</span>
+      </a>
+      <a class="cta-link" href="../index.html#products">
+        <b>엑셀·노션 템플릿</b>
+        <span>업무·부업에 쓰는 유료 템플릿과 전자책</span>
+        <span class="go">상품 보기 →</span>
+      </a>
+      <a class="cta-link" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">
+        <b>리틀리</b>
+        <span>판매 채널과 상품을 한 페이지에 모아 둔 링크</span>
+        <span class="go">열기 →</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <b>뾰로롱 스튜디오</b>
+        <p>업무와 부업에 바로 쓰는 엑셀·구글 시트·노션 템플릿을 만듭니다.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html#free">무료 자료</a>
+      <a href="../index.html#products">디지털 상품</a>
+      <a href="../index.html#service">맞춤 제작</a>
+      <a href="https://litt.ly/ppyororong" target="_blank" rel="noopener">리틀리</a>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>이 계산기는 무료로 제공되며, 입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p>
+    <p>© 2026 뾰로롱 스튜디오 · Ppyororong Studio.</p>
+  </div>
+</footer>
+
+<script src="tools.js" defer></script>
+</body>
+</html>
