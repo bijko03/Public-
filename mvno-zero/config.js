@@ -18,8 +18,9 @@ window.ALPICK_CONFIG = {
    *   slots  : 각 광고 단위 ID (비워 두면 해당 자리는 숨김)
    */
   adsense: {
+    // 애드센스 계정: pub-2004702778711697 (사이트 승인 후 enabled: true로 변경)
     enabled: false,
-    client: "",
+    client: "ca-pub-2004702778711697",
     slots: {
       top: "",
       mid: "",
