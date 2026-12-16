@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d3fc4"/>
+      <stop offset="1" stop-color="#2a8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="110" r="190" fill="#ffffff" opacity="0.07"/>
+  <circle cx="1120" cy="520" r="240" fill="#ffffff" opacity="0.06"/>
+  <rect x="72" y="72" width="64" height="64" rx="18" fill="#ffffff"/>
+  <text x="104" y="119" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#1458f5" text-anchor="middle">A</text>
+  <text x="154" y="118" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">알뜰픽 AlPick</text>
+  <text x="72" y="248" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#ffffff">알뜰폰 0원·10원</text>
+  <text x="72" y="340" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#ffffff">초저가 요금제 비교</text>
+  <text x="72" y="416" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#dbe9ff">할인 끝난 뒤 요금까지 더한 12개월·24개월 총액</text>
+  <rect x="72" y="462" width="256" height="58" rx="14" fill="#ffffff"/>
+  <text x="200" y="500" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#1458f5" text-anchor="middle">2026.12.16 기준</text>
+  <text x="352" y="500" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">통신사 공식 홈페이지 수집 · 매일 갱신</text>
+</svg>

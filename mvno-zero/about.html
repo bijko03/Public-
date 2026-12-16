@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사이트 소개 및 문의 | 알뜰픽(AlPick)</title>
+  <meta name="description" content="알뜰픽(AlPick)은 알뜰폰 0원·10원·초저가·평생할인 요금제를 1년·2년 총액 기준으로 비교하는 정보 사이트입니다. 데이터 수집 방법과 운영 원칙, 문의처를 안내합니다.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://bijko03.github.io/ppyororong-studio/mvno-zero/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="알뜰픽(AlPick)">
+  <meta property="og:title" content="사이트 소개 및 문의 | 알뜰픽(AlPick)">
+  <meta property="og:description" content="알뜰폰 0원·10원·초저가 요금제를 1년·2년 총액 기준으로 비교하는 정보 사이트입니다.">
+  <meta property="og:url" content="https://bijko03.github.io/ppyororong-studio/mvno-zero/about.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231458f5'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='900' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="알뜰픽 홈">
+        <span class="logo-mark" aria-hidden="true">A</span>
+        알뜰픽 <small>AlPick</small>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">요금제 비교</a>
+        <a href="index.html#calc">24개월 계산기</a>
+        <a href="guide.html">가이드</a>
+        <a href="about.html" aria-current="page">소개</a>
+        <a class="nav-cta" href="index.html#plans">요금제 보기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:26px">
+    <article class="prose">
+      <h1 style="font-size:clamp(26px,4vw,36px);letter-spacing:-0.03em;margin:0 0 12px">알뜰픽(AlPick) 소개</h1>
+      <p>
+        알뜰픽은 <strong>알뜰폰(MVNO) 0원·10원·1,000원 이하 초저가 요금제와 평생할인 요금제</strong>를
+        “할인 기간이 끝난 뒤 요금까지 더한 실제 부담”으로 비교하는 정보 사이트입니다.
+      </p>
+      <p>
+        알뜰폰 요금제는 처음 몇 달만 싸고 그 뒤 정상가로 오르는 경우가 많아, 월 요금만 보고 고르면
+        2년 동안 수십만 원을 더 낼 수 있습니다. 알뜰픽은 통신사 공식 홈페이지에서 확인된 요금·할인 기간·
+        할인 종료 후 요금·약정·eSIM 지원·유심 비용·사은품을 한 화면에 정리하고,
+        <strong>12개월·24개월 총액</strong>을 계산해 보여 줍니다.
+      </p>
+
+      <h2>데이터 수집 방법</h2>
+      <ul>
+        <li>통신사 공식 홈페이지에 공시된 요금제 정보를 공개 비교 자료(빠꼼이, 엑셀코스피 등)를 통해 교차 확인합니다.</li>
+        <li>요금제별 통신사, 요금제명, 통신망(SKT/KT/LG U+), 기술방식(LTE/5G), 데이터 제공량과 소진 후 속도, 통화·문자, 할인 월요금, 할인 기간, 할인 종료 후 요금, 정상가, 약정 여부, eSIM 지원, 유심 비용, 사은품, 공식 신청 URL을 기록합니다.</li>
+        <li>수집 스크립트(<code>scripts/fetch_plans.py</code>)로 하루 단위 갱신을 기준으로 하며, 실제 확인일은 각 요금제 카드와 페이지 상단에 표시합니다.</li>
+        <li>요금·혜택은 통신사 사정으로 수시로 바뀔 수 있어, 가입 전 통신사 공식 가입 화면에서 최종 확인하시도록 안내합니다.</li>
+      </ul>
+
+      <h2>편집 원칙</h2>
+      <ul>
+        <li><strong>요금 순위는 요금으로만 정합니다.</strong> 광고·제휴 수수료가 순위에 영향을 주지 않습니다.</li>
+        <li>할인 기간이 끝난 뒤의 비용을 숨기지 않고 1년·2년 총액과 함께 표시합니다.</li>
+        <li>유심비·사은품·결합 할인처럼 총액에 넣지 않은 항목은 별도 항목으로 안내합니다.</li>
+        <li>요금제를 직접 판매·중개하지 않으며, [신청하기] 버튼은 통신사 공식 가입 페이지(또는 제휴 추적 링크)로 이동합니다.</li>
+      </ul>
+
+      <h2>수익 구조 및 제휴 안내</h2>
+      <p>
+        알뜰픽은 사이트 운영을 위해 Google AdSense 등 광고 게재와 쿠팡파트너스·링크프라이스·애드픽 등
+        제휴(CPA) 프로그램을 이용할 수 있습니다. 제휴 링크를 통해 가입·구매가 이루어지면 운영자는 일정 수수료를 받을 수 있으며,
+        이는 이용자에게 추가 비용을 발생시키지 않습니다. 제휴 관계는 해당 링크가 “광고·제휴”로 표시되거나
+        `rel="sponsored"` 속성으로 구분됩니다.
+      </p>
+
+      <h2>문의</h2>
+      <p>
+        데이터 오류 제보, 요금제 정보 수정 요청, 제휴·광고 문의는 아래 이메일로 보내 주세요.
+        확인 후 영업일 기준 2~3일 안에 답변드립니다.
+      </p>
+      <div class="card" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center">
+        <div><strong>운영</strong> 알뜰픽(AlPick)</div>
+        <div><strong>이메일</strong> <a href="mailto:bijko03@naver.com">bijko03@naver.com</a></div>
+        <div><strong>데이터 확인일</strong> 2026-12-16</div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">알뜰픽 <span style="font-weight:600;font-size:12px;color:#9fb0cc">AlPick</span></div>
+      <div class="footer-links">
+        <a href="index.html">요금제 비교</a>
+        <a href="guide.html">알뜰폰 가이드</a>
+        <a href="about.html">사이트 소개</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+      </div>
+      <div class="footer-meta">문의 <a href="mailto:bijko03@naver.com" style="color:#dbe4f3">bijko03@naver.com</a> · © 2026 알뜰픽(AlPick)</div>
+    </div>
+  </footer>
+</body>
+</html>

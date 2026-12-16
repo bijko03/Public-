@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bijko03.github.io/mvno-zero/sitemap.xml
