@@ -51,7 +51,8 @@ window.ALPICK_CONFIG = {
     },
     default: "",
     // 자급제폰·유심 최저가 보기 링크 (쿠팡파트너스 단축링크 등)
-    usimDealUrl: "",
-    usimDealLabel: "자급제폰·유심 최저가 보기"
+    // 링크프라이스 승인 완료(2026-12-16, 자동승인) — 유심사(usimsa) 최대 12.6% CPS
+    usimDealUrl: "https://newtip.net/click.php?m=usimsa&a=A100711811&l=0000",
+    usimDealLabel: "유심·eSIM 최저가 보기 (제휴)"
   }
 };
