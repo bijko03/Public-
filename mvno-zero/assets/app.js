@@ -252,7 +252,7 @@
       ? '<div class="pf-seg is-life"><small>평생 할인</small><b>월 ' + num(p.discount_price) + "원</b><small>가입 기간 내내 같은 요금</small></div>"
       : '<div class="pf-seg"><small>1~' + p.discount_months + "개월</small><b>월 " + num(p.discount_price) + "원</b></div>" +
         '<div class="pf-seg after"><small>' + (p.discount_months + 1) + "개월째부터</small><b>월 " + num(p.after_price) + "원</b><small>" +
-          (p.after_price >= p.discount_price * 10 && p.discount_price > 0 ? "약 " + Math.round(p.after_price / p.discount_price) + "배" : "정상가 전환") + "</small></div>";
+          (p.discount_price > 0 && p.after_price / p.discount_price <= 50 && p.after_price / p.discount_price >= 2 ? "약 " + Math.round(p.after_price / p.discount_price) + "배" : "정상가 전환") + "</small></div>";
 
     var detail =
       '<dl class="kv">' +

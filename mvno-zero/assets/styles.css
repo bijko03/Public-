@@ -23,6 +23,7 @@
   --shadow-sm: 0 2px 8px rgba(20, 33, 61, 0.06);
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -78,6 +79,7 @@ button, input, select { font: inherit; }
 
 /* ── 광고 슬롯 ────────────────────────────────────── */
 .ad-wrap { margin: 22px auto; text-align: center; }
+.ad-wrap:has(.ad-slot:not(.is-filled)) { display: none; }
 .ad-label { display: inline-block; font-size: 10px; letter-spacing: 0.12em; color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; margin-bottom: 4px; background: #fff; }
 .ad-slot {
   min-height: 96px; border: 1px dashed #c8d2e3; border-radius: 12px; background: #fbfcff;

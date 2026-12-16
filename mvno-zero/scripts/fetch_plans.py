@@ -509,6 +509,13 @@ def build(offline: bool = False) -> dict:
         cleaned.append(p)
     plans = cleaned
 
+    # 사은품 문구에서 수집 잔여물(마감 표시 등) 정리
+    for p in plans:
+        parts = [x.strip(" /·,") for x in (p.get("gift") or "").split(" / ")]
+        parts = [x for x in parts if x and "마감" not in x and x not in ("혜택", ",", "상시")]
+        p["gift"] = " / ".join(dict.fromkeys(parts))[:200] or "없음(공식 확인)"
+        # 비율이 너무 큰 경우 배지 문구는 프론트에서 처리
+
     # 보완 정보 적용
     for p in plans:
         ov = OVERRIDES.get(p["id"], {})
