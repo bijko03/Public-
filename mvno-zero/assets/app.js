@@ -497,11 +497,13 @@
 
   function initUsimCta() {
     var url = usimDealUrl();
+    var label = (CFG.affiliate && CFG.affiliate.usimDealLabel) || "유심·eSIM 최저가 보기 (제휴)";
     document.querySelectorAll("[data-usim-deal]").forEach(function (el) {
       if (url) {
         el.setAttribute("href", url);
         el.setAttribute("target", "_blank");
         el.setAttribute("rel", "sponsored nofollow noopener");
+        el.textContent = label + " ↗";
         el.hidden = false;
       } else {
         el.hidden = true;
