@@ -1,0 +1,126 @@
+<p><img src="https://bijko03.github.io/ppyororong-studio/img/mkt20261218b/cover1_1200x675.png" alt="홈오피스·서버랙 랜선 정리 규격 가이드 표지" style="max-width:100%;" /></p>
+<p>홈오피스나 사무실에 허브랙·서버랙을 하나 들이면 가장 먼저 무너지는 곳이 배선입니다. 랜선은 케이블 타이로 대충 묶고, 전원선은 책상 밑에서 엉키고, 랙 안은 어느 선이 어디로 가는지 보이지 않습니다. 그런데 막상 정리하려고 보면 CAT5e인지 CAT6인지, UTP인지 STP인지, 1U 판넬이 내 랙에 맞는지 헷갈립니다.</p>
+<p>이 글은 <strong>홈오피스·서버랙 랜선을 정리하기 전에 30초 동안 확인하는 규격 가이드</strong>입니다. CAT5e·CAT6·CAT6A·CAT7 차이를 한 표로 정리하고, 8개 체크리스트 항목마다 맞는 규격템(쿠팡 직링크)을 연결했습니다. 가격·구성은 2026-12-18 기준입니다.</p>
+
+<h2>1. 랜선 규격 30초 비교 — CAT5e·CAT6·CAT6A·CAT7</h2>
+<p>랜선은 이름 앞의 <strong>CAT 등급</strong>과 뒤의 <strong>차폐 방식(UTP·STP·SSTP)</strong>으로 나뉩니다. CAT 등급이 높을수록 주파수(대역폭)가 넓어 더 빠른 속도를 받을 수 있지만, 공유기·스위치·랜카드가 그 속도를 함께 받쳐 줘야 제 성능이 나옵니다.</p>
+<table>
+<thead>
+<tr><th>규격</th><th>주파수</th><th>최대 속도</th><th>차폐</th><th>이런 곳에</th></tr>
+</thead>
+<tbody>
+<tr><td>CAT5e</td><td>100 MHz</td><td>1Gbps (100m)</td><td>UTP 비차폐</td><td>가정·사무실 일반 유선</td></tr>
+<tr><td>CAT6</td><td>250 MHz</td><td>1Gbps (100m) · 10Gbps는 약 55m 이내</td><td>UTP</td><td>기가비트 가정·사무실 기본</td></tr>
+<tr><td>CAT6A</td><td>500 MHz</td><td>10Gbps (100m)</td><td>STP·FTP 차폐</td><td>서버·스위치실, 노이즈 많은 현장</td></tr>
+<tr><td>CAT7</td><td>600 MHz</td><td>10Gbps (100m)</td><td>SSTP 이중 차폐</td><td>고속 유선, 노이즈 환경</td></tr>
+</tbody>
+</table>
+<p>· <strong>UTP</strong>는 차폐가 없는 일반 케이블, <strong>STP·FTP</strong>는 한 겹 차폐, <strong>SSTP</strong>는 이중 차폐입니다. 차폐 케이블은 접지·노이즈 환경에서 안정적이지만, 일반 가정에서는 CAT6 UTP만으로도 기가비트 인터넷을 충분히 씁니다.</p>
+<p>· CAT7은 ISO/IEC Class F(600MHz) 규격이고, 시중에 파는 다이렉트 랜선은 RJ45 커넥터가 달린 형태로 나옵니다. 랙 안에서는 <strong>락 타입(잠금형)</strong> 커넥터를 쓰면 선이 흔들려도 빠지지 않습니다.</p>
+
+<h2>2. 30초 자가진단 — 랜선·케이블 정리 체크리스트 8</h2>
+<p>다음 항목 중 하나라도 해당되면, 오른쪽 해결템이 그 상황을 전제로 만든 규격입니다.</p>
+<p><img src="https://bijko03.github.io/ppyororong-studio/img/mkt20261218b/fig1_checklist_1200x820.png" alt="홈오피스·서버랙 랜선 정리 체크리스트 8 도표" style="max-width:100%;" /></p>
+<table>
+<thead>
+<tr><th>체크</th><th>이런 상황이라면</th><th>해결템 (쿠팡 직링크)</th><th>가격</th></tr>
+</thead>
+<tbody>
+<tr><td>☐</td><td>랙 뒤 케이블이 엉켜 어느 선인지 모른다</td><td><a href="https://www.coupang.com/vp/products/9879507013" target="_blank" rel="noopener">1U 케이블 매니지먼트 판넬 (스틸·블랙)</a></td><td>27,550원</td></tr>
+<tr><td>☐</td><td>랙 안으로 들어오는 랜선이 그대로 보인다</td><td><a href="https://www.coupang.com/vp/products/9879517876" target="_blank" rel="noopener">허브랙 배선 정리 판넬 (아이보리)</a></td><td>14,780원</td></tr>
+<tr><td>☐</td><td>공유기 옆 1m·3m 짧은 랜선이 필요하다</td><td><a href="https://www.coupang.com/vp/products/9879553743" target="_blank" rel="noopener">CAT.7 SSTP 랜케이블 1m</a> / <a href="https://www.coupang.com/vp/products/9879517923" target="_blank" rel="noopener">3m</a></td><td>13,360원~</td></tr>
+<tr><td>☐</td><td>랙·현장에서 선이 흔들려 빠진다</td><td><a href="https://www.coupang.com/vp/products/9879514863" target="_blank" rel="noopener">CAT.6A STP 락 타입 랜케이블 3m</a></td><td>24,840원</td></tr>
+<tr><td>☐</td><td>사무실 책상 2m 락 랜선이 필요하다</td><td><a href="https://www.coupang.com/vp/products/9879554281" target="_blank" rel="noopener">CAT.6 UTP 락 랜케이블 2m</a></td><td>18,610원</td></tr>
+<tr><td>☐</td><td>층간·방간 30m 장거리를 이어야 한다</td><td><a href="https://www.coupang.com/vp/products/9656428507" target="_blank" rel="noopener">CAT.6 UTP 랜케이블 30m (노랑)</a></td><td>30,040원</td></tr>
+<tr><td>☐</td><td>랜선을 직접 잘라 커넥터를 압착한다</td><td><a href="https://www.coupang.com/vp/products/9879516423" target="_blank" rel="noopener">RJ45 8P8C 플러그 커넥터 100개입</a></td><td>24,840원</td></tr>
+<tr><td>☐</td><td>책상 밑·TV 뒤 전선을 한 묶음으로</td><td><a href="https://www.coupang.com/vp/products/9873973656" target="_blank" rel="noopener">헤리컬밴드 10m 19mm 화이트</a></td><td>14,570원</td></tr>
+</tbody>
+</table>
+
+<h2>3. 항목별로 보면 — 왜 이 규격이 필요한가</h2>
+<h3>① 랙 뒤 케이블이 엉켰다 → 허브랙 1U 케이블 매니지먼트 판넬</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch28/AZ00747785/main.jpg" alt="허브랙 1U 케이블 매니지먼트 판넬" style="max-width:100%;" /></p>
+<p>랙 높이 1U(약 44mm)를 쓰는 스틸 판넬에 고리가 달려 있어 패치 케이블을 깔끔하게 끼워 정리할 수 있습니다. 랙 뒤편 배선이 엉키지 않아 유지보수와 점검이 쉬워집니다. 규격 1U, 길이 48.26cm, 블랙, 강원전자 제품입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879507013" target="_blank" rel="noopener">허브랙 서버랙 케이블 매니지먼트 판넬 1U 블랙 — 27,550원 (쿠팡)</a></p>
+
+<h3>② 랙 안 랜선이 그대로 보인다 → 허브랙 배선 정리 판넬 아이보리</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch32/AZ00747790/main.jpg" alt="허브랙 배선 정리 판넬 아이보리" style="max-width:100%;" /></p>
+<p>허브랙 안으로 들어오는 인터넷선·랜선을 판넬 뒤로 정돈해 통신 장비 주변을 깔끔하게 만드는 배선 정리 판넬입니다. 선이 엉키지 않아 유지보수와 점검이 쉬워집니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879517876" target="_blank" rel="noopener">허브랙 배선 정리 판넬 아이보리 (스틸) — 14,780원 (쿠팡)</a></p>
+
+<h3>③ 공유기 옆 짧은 구간 → CAT.7 SSTP 다이렉트 랜케이블 1m·3m</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch32/AZ00769151/main.jpg" alt="CAT.7 SSTP 다이렉트 랜케이블 3m" style="max-width:100%;" /></p>
+<p>이중 차폐(SSTP) 구조로 노이즈 영향을 줄인 CAT.7 규격(600MHz) 랜케이블입니다. 공유기와 PC·TV·게임기를 짧게 연결할 때 쓰기 좋습니다. 1m(13,360원)과 3m(17,050원) 두 가지 길이가 있습니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879553743" target="_blank" rel="noopener">CAT.7 SSTP 다이렉트 랜케이블 1m — 13,360원 (쿠팡)</a><br />· <a href="https://www.coupang.com/vp/products/9879517923" target="_blank" rel="noopener">CAT.7 SSTP 다이렉트 랜케이블 3m — 17,050원 (쿠팡)</a></p>
+
+<h3>④ 랙·현장에서 선이 흔들린다 → CAT.6A STP 락 타입 3m</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch30/AZ00769183/main.jpg" alt="CAT.6A STP 랙 락 타입 랜케이블 3m" style="max-width:100%;" /></p>
+<p>차폐(STP) 구조로 전기적 노이즈를 줄여 주는 CAT.6A(500MHz) 3m 랜케이블입니다. 커넥터가 빠지지 않도록 잠그는 락 타입이라 서버실·산업 현장처럼 선이 흔들리는 곳에서도 연결이 유지됩니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879514863" target="_blank" rel="noopener">CAT.6A STP 랜케이블 3m 락 타입 차폐형 — 24,840원 (쿠팡)</a></p>
+
+<h3>⑤ 사무실 책상 2m 락 랜선 → CAT.6 UTP 락 타입 2m</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch33/AZ00768968/main.jpg" alt="CAT.6 UTP 락 타입 랜케이블 2m" style="max-width:100%;" /></p>
+<p>기가비트 기본 규격인 CAT.6 UTP 2m 랜케이블입니다. 커넥터가 빠지지 않게 잠기는 락 타입으로 PC·공유기·허브를 연결할 때 안정적으로 쓰기 좋습니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879554281" target="_blank" rel="noopener">CAT.6 UTP 랜케이블 2m 락 타입 — 18,610원 (쿠팡)</a></p>
+
+<h3>⑥ 층간·방간 장거리 → CAT.6 UTP 30m (노랑)</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch30/AZ00769067/main.jpg" alt="CAT.6 UTP 랜케이블 30m 노랑" style="max-width:100%;" /></p>
+<p>기가비트 인터넷을 위한 CAT.6 UTP 규격 30m 랜케이블입니다. 사무실 책상에서 다른 방까지, 층과 층 사이를 이어 줄 만큼 길이가 넉넉해 배선 공사 없이 선을 돌리기 편합니다. 50m가 필요하면 CAT.5E UTP 50m(29,770원)도 있습니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9656428507" target="_blank" rel="noopener">CAT.6 UTP 랜케이블 30m 노랑 — 30,040원 (쿠팡)</a><br />· <a href="https://www.coupang.com/vp/products/9795509394" target="_blank" rel="noopener">CAT.5E UTP 랜케이블 50m 그레이 — 29,770원 (쿠팡)</a></p>
+
+<h3>⑦ 랜선을 직접 만든다 → RJ45 8P8C 플러그 커넥터 100개입</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch30/AZ00861010/main.jpg" alt="RJ45 8P8C 플러그 커넥터 100개입" style="max-width:100%;" /></p>
+<p>랜케이블을 원하는 길이로 잘라 직접 압착할 때 쓰는 RJ45 8P8C 플러그 100개입입니다. CAT5·CAT5E 랜선에 맞고, 100개가 한 봉지에 들어 있어 현장 배선 작업을 넉넉하게 할 수 있습니다. 압착은 랜툴과 함께 사용합니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879516423" target="_blank" rel="noopener">RJ45 8P8C 플러그 커넥터 100개 CAT5 — 24,840원 (쿠팡)</a></p>
+
+<h3>⑧ 책상 밑·TV 뒤 전선 정리 → 헤리컬밴드 10m 19mm · 케이블 정리박스</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch28/AZ00773943/main.jpg" alt="헤리컬밴드 케이블 전선 정리 10m 화이트" style="max-width:100%;" /></p>
+<p>여러 가닥의 케이블을 나선 모양으로 감아 한 묶음으로 만들어 주는 헤리컬밴드입니다. 10m 길이에 폭 19mm로 PC·모니터·TV 뒤 전선을 정리할 때 필요한 만큼 잘라 씁니다. 폭 30mm·5m(21,730원)나 길이 10m·19mm(14,570원) 중 배선 굵기에 맞춰 고르면 됩니다.</p>
+<p>멀티탭과 충전기까지 통째로 가리고 싶다면 PP 소재 케이블 정리박스(400×164×136mm, 24,350원)가 깔끔합니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9873973656" target="_blank" rel="noopener">케이블 정리용 헤리컬밴드 10m 19mm 화이트 — 14,570원 (쿠팡)</a><br />· <a href="https://www.coupang.com/vp/products/8650113882" target="_blank" rel="noopener">헤리컬밴드 케이블 전선 정리 10m 화이트 — 22,350원 (쿠팡)</a><br />· <a href="https://www.coupang.com/vp/products/6468235100" target="_blank" rel="noopener">케이블 정리박스 다크그레이 400×164×136mm — 24,350원 (쿠팡)</a></p>
+
+<h2>4. 일반 저가형 vs 규격템 — 한눈에 비교</h2>
+<table>
+<thead>
+<tr><th>항목</th><th>일반 저가형</th><th>이 글의 규격템</th></tr>
+</thead>
+<tbody>
+<tr><td>랙 배선</td><td>그냥 묶어 둔 랜선·전원선</td><td>1U 매니지먼트 판넬(스틸·1U·48.26cm)</td></tr>
+<tr><td>랙 안 정리</td><td>빈 공간에 선이 그대로 노출</td><td>배선 정리 판넬(아이보리·스틸)</td></tr>
+<tr><td>짧은 구간 랜선</td><td>규격 불명 저가선, 길이 안 맞음</td><td>CAT.7 SSTP 1m / 3m (600MHz 이중 차폐)</td></tr>
+<tr><td>현장·랙 랜선</td><td>일반 커넥터, 흔들리면 빠짐</td><td>CAT.6A STP 3m 락 타입(500MHz 차폐)</td></tr>
+<tr><td>기가비트 기본</td><td>CAT5(1Gbps) 구형</td><td>CAT.6 UTP 2m 락 / 30m</td></tr>
+<tr><td>장거리 배선</td><td>짧은 랜선 여러 개 연장</td><td>CAT.6 30m · CAT.5E 50m 한 롤</td></tr>
+<tr><td>랜선 직접 제작</td><td>커넥터 소량 구매·개당 비쌈</td><td>RJ45 8P8C 100개입</td></tr>
+<tr><td>전선 정리</td><td>비닐끈·테이프로 대충</td><td>헤리컬밴드 10m(19mm·30mm) · 정리박스</td></tr>
+</tbody>
+</table>
+
+<h2>5. 쿠팡 직링크 모음 (2026-12-18 기준)</h2>
+<ul>
+<li><a href="https://www.coupang.com/vp/products/9879507013" target="_blank" rel="noopener">허브랙 서버랙 케이블 매니지먼트 판넬 1U 블랙</a> — 27,550원</li>
+<li><a href="https://www.coupang.com/vp/products/9879517876" target="_blank" rel="noopener">허브랙 배선 정리 판넬 아이보리</a> — 14,780원</li>
+<li><a href="https://www.coupang.com/vp/products/9879553743" target="_blank" rel="noopener">CAT.7 SSTP 다이렉트 랜케이블 1m</a> — 13,360원</li>
+<li><a href="https://www.coupang.com/vp/products/9879517923" target="_blank" rel="noopener">CAT.7 SSTP 다이렉트 랜케이블 3m</a> — 17,050원</li>
+<li><a href="https://www.coupang.com/vp/products/9879514863" target="_blank" rel="noopener">CAT.6A STP 랜케이블 3m 락 타입</a> — 24,840원</li>
+<li><a href="https://www.coupang.com/vp/products/9879554281" target="_blank" rel="noopener">CAT.6 UTP 랜케이블 2m 락 타입</a> — 18,610원</li>
+<li><a href="https://www.coupang.com/vp/products/9656428507" target="_blank" rel="noopener">CAT.6 UTP 랜케이블 30m 노랑</a> — 30,040원</li>
+<li><a href="https://www.coupang.com/vp/products/9795509394" target="_blank" rel="noopener">CAT.5E UTP 랜케이블 50m 그레이</a> — 29,770원</li>
+<li><a href="https://www.coupang.com/vp/products/9879516423" target="_blank" rel="noopener">RJ45 8P8C 플러그 커넥터 100개 CAT5</a> — 24,840원</li>
+<li><a href="https://www.coupang.com/vp/products/9873973656" target="_blank" rel="noopener">케이블 정리용 헤리컬밴드 10m 19mm 화이트</a> — 14,570원</li>
+<li><a href="https://www.coupang.com/vp/products/8650113882" target="_blank" rel="noopener">헤리컬밴드 케이블 전선 정리 10m 화이트</a> — 22,350원</li>
+<li><a href="https://www.coupang.com/vp/products/6468235100" target="_blank" rel="noopener">케이블 정리박스 다크그레이 400×164×136mm</a> — 24,350원</li>
+</ul>
+<p>모두 공급사에서 직접 보내는 위탁배송 상품이고 배송비는 무료입니다. 평균 2~3영업일 내 발송되며, 제주·도서산간은 추가 배송비가 붙을 수 있습니다. 가격은 2026-12-18 기준이므로 결제 전에 상품 페이지에서 실제 금액을 확인하세요.</p>
+
+<h2>6. 랙 정리 결과도 기록으로 — 무료 엑셀과 함께</h2>
+<p>실물 장비와 랜선은 쿠팡으로 해결하고, 포트 번호·장비 목록·구매 내역은 아래 무료 도구로 정리해 두면 다음 점검 때 훨씬 편합니다. 이 글의 실물 상품과 뾰로롱 스튜디오의 디지털 자료가 서로 이어집니다.</p>
+<ul>
+<li><a href="https://bijko03.github.io/ppyororong-studio/free/2027-business-dashboard-lite-KR.xlsx" target="_blank" rel="noopener">2027 가계부·손익 대시보드 무료 라이트판 (엑셀 .xlsx)</a> — 장비·소모품 구매 내역을 항목별로 집계</li>
+<li><a href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">이쓰리 랩 스마트스토어 — 실무 엑셀·노션·2027 플래너·3D 도면</a></li>
+<li><a href="https://ctee.kr/item/store/126639" target="_blank" rel="noopener">2027 올인원 연간 일정표·손익 대시보드 (완성형)</a></li>
+<li><a href="https://bookk.co.kr/bookStore/6b20af0545f398d94f11a0ca" target="_blank" rel="noopener">부크크 1호 《라인은 조용히 늙는다》 — 9,900원</a></li>
+<li><a href="https://litt.ly/ppyororong" target="_blank" rel="noopener">리틀리 뾰로롱 — 전체 링크 모음 (쿠팡 큐레이션 포함)</a></li>
+</ul>
+
+<p><small>이 글은 2026-12-18 기준 쿠팡 승인 상품 정보(상품명·옵션·가격)를 바탕으로 작성했습니다. 가격과 구성은 판매처에서 바뀔 수 있습니다. 상품 설명은 판매 페이지의 상품정보제공고시를 확인하세요. 이 글은 AI의 도움을 받아 작성했습니다.</small></p>

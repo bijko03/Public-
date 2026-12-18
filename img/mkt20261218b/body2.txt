@@ -1,0 +1,124 @@
+<p><img src="https://bijko03.github.io/ppyororong-studio/img/mkt20261218b/cover2_1200x675.png" alt="자가수리 공구 규격 가이드 표지" style="max-width:100%;" /></p>
+<p>자가수리 공구를 사다 보면 가장 먼저 막히는 곳이 '규격'입니다. 소켓에 적힌 <strong>1/2</strong>은 렌치에 물리는 사각 부분이고, <strong>21mm</strong>는 풀려는 볼트의 육각부 지름입니다. 이 둘을 헷갈리면 렌치가 안 맞거나 헛돌아서 볼트 머리만 뭉개게 됩니다.</p>
+<p>이 글은 <strong>임팩트소켓과 스파크플러그 소켓을 사기 전에 30초 동안 확인하는 규격 가이드</strong>입니다. 인치→mm 변환표와 8개 체크리스트, 항목별 해결템(쿠팡 직링크)을 정리했습니다. 가격·구성은 2026-12-18 기준입니다.</p>
+
+<h2>1. 30초 규격 읽기 — 소켓 라벨 보는 법</h2>
+<p>소켓 규격은 보통 <strong>드라이브(렌치 사각) 인치 × 볼트 규격(mm 또는 인치)</strong> 순서로 적힙니다. 예를 들어 '1/2인치 × 21mm'는 1/2인치 임팩트 렌치에 끼워 21mm 너트에 쓰는 소켓입니다.</p>
+<table>
+<thead>
+<tr><th>표기</th><th>앞 숫자 = 드라이브</th><th>뒤 숫자 = 볼트 규격</th><th>대표 용도</th></tr>
+</thead>
+<tbody>
+<tr><td>1/2인치 × 21mm</td><td>1/2인치 (12.7mm) 사각</td><td>21mm 육각 너트</td><td>차량 휠 너트, 하체 볼트</td></tr>
+<tr><td>3/8인치 × 5/8인치</td><td>3/8인치 (9.5mm) 사각</td><td>5/8인치 (16mm) 점화플러그</td><td>스파크플러그 교체</td></tr>
+<tr><td>3/4인치 × 33mm</td><td>3/4인치 (19mm) 사각</td><td>33mm 대형 너트</td><td>트럭·중장비·산업 설비</td></tr>
+</tbody>
+</table>
+<p>· <strong>인치→mm 변환</strong>: 1/2인치=12.7mm · 3/8인치=9.5mm · 3/4인치=19.05mm · 5/8인치=15.875mm(≈16mm) · 13/16인치=20.637mm(≈21mm)</p>
+<p>· <strong>임팩트소켓</strong>은 임팩트 렌치의 강한 충격 토크를 견디도록 일반 소켓보다 두껍고 단단하게 만든 전용 소켓입니다. 제품마다 크롬몰리브덴스틸·합금강 소재를 씁니다.</p>
+<p>· 볼트 규격은 차종·기종마다 다릅니다. 특히 스파크플러그는 16mm(5/8)인지 21mm(13/16)인지 교체 전에 육각부를 직접 재서 확인하세요.</p>
+
+<h2>2. 30초 자가진단 — 자가수리 공구 체크리스트 8</h2>
+<p>다음 항목 중 하나라도 해당되면, 오른쪽 해결템이 그 작업을 전제로 만든 규격입니다.</p>
+<p><img src="https://bijko03.github.io/ppyororong-studio/img/mkt20261218b/fig2_checklist_1200x820.png" alt="자가수리 공구 체크리스트 8 도표" style="max-width:100%;" /></p>
+<table>
+<thead>
+<tr><th>체크</th><th>이런 상황이라면</th><th>해결템 (쿠팡 직링크)</th><th>가격</th></tr>
+</thead>
+<tbody>
+<tr><td>☐</td><td>차량 휠 너트를 임팩트 렌치로 풀고 싶다</td><td><a href="https://www.coupang.com/vp/products/1662390594" target="_blank" rel="noopener">임팩트소켓 1/2인치 21mm 4NV-21</a></td><td>25,220원</td></tr>
+<tr><td>☐</td><td>좁은 휠 홀에 일반 소켓이 안 들어간다</td><td><a href="https://www.coupang.com/vp/products/6029243090" target="_blank" rel="noopener">12각 날씬형 롱 임팩트소켓 1/2인치 19mm</a></td><td>18,210원</td></tr>
+<tr><td>☐</td><td>깊은 스터드·롱 너트를 조여야 한다</td><td><a href="https://www.coupang.com/vp/products/166345057" target="_blank" rel="noopener">임팩트소켓 롱 1/2인치 28mm</a></td><td>22,350원</td></tr>
+<tr><td>☐</td><td>트럭·중장비의 큰 너트를 풀어야 한다</td><td><a href="https://www.coupang.com/vp/products/9246323283" target="_blank" rel="noopener">임팩트소켓 3/4인치 33mm 대형</a></td><td>24,410원</td></tr>
+<tr><td>☐</td><td>점화플러그 육각부가 16mm(5/8인치)</td><td><a href="https://www.coupang.com/vp/products/9879524655" target="_blank" rel="noopener">스파크플러그 소켓 3/8×5/8인치</a></td><td>26,530원</td></tr>
+<tr><td>☐</td><td>점화플러그 육각부가 21mm(13/16인치)</td><td><a href="https://www.coupang.com/vp/products/282027765" target="_blank" rel="noopener">스파크플러그 소켓 3/8×21mm(13/16)</a></td><td>17,470원</td></tr>
+<tr><td>☐</td><td>머리가 뭉개진 볼트를 풀어야 한다</td><td><a href="https://www.coupang.com/vp/products/291532709" target="_blank" rel="noopener">스터드 리무버 소켓 1/2인치 12mm</a></td><td>24,410원</td></tr>
+<tr><td>☐</td><td>전자기기 작은 나사를 분해·조립한다</td><td><a href="https://www.coupang.com/vp/products/7263129805" target="_blank" rel="noopener">정밀 드라이버 세트 34종 (교체형)</a></td><td>21,090원</td></tr>
+</tbody>
+</table>
+
+<h2>3. 항목별로 보면 — 왜 이 규격이 필요한가</h2>
+<h3>① 차량 휠 너트 → 임팩트소켓 1/2인치 21mm 4NV-21</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch31/AZ00839352/main.jpg" alt="임팩트소켓 1/2인치 21mm 4NV-21" style="max-width:100%;" /></p>
+<p>차량 정비에서 가장 많이 쓰는 21mm 규격의 1/2인치(12.7mm) 임팩트소켓입니다. 휠 너트와 하체 볼트 작업에 맞고, 강한 충격 토크를 견디도록 두껍게 만든 임팩트 전용 소켓입니다. 일본산 합금강, 모델 4NV-21입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/1662390594" target="_blank" rel="noopener">임팩트소켓 1/2인치 21mm 4NV-21 — 25,220원 (쿠팡)</a></p>
+
+<h3>② 좁은 휠 홀 → 12각 날씬형 롱 임팩트소켓 1/2인치 19mm</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch32/AZ00838165/main.jpg" alt="12각 날씬형 롱 임팩트소켓 1/2인치 19mm" style="max-width:100%;" /></p>
+<p>소켓 벽을 얇게 만든 12각 날씬형 롱 소켓입니다. 휠 너트 주변 여유가 적은 차량에서도 걸림이 적고, 12각 구조라 각도가 어긋난 너트도 잡기 쉽습니다. 지니어스 모델 448519입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/6029243090" target="_blank" rel="noopener">12각 날씬형 롱 임팩트소켓 1/2인치 19mm — 18,210원 (쿠팡)</a></p>
+
+<h3>③ 깊은 스터드 너트 → 임팩트소켓 롱 1/2인치 28mm</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch31/AZ00838874/main.jpg" alt="임팩트소켓 롱 1/2인치 28mm" style="max-width:100%;" /></p>
+<p>소켓이 길어 깊은 구멍이나 튀어나온 스터드 너트에도 들어가는 1/2인치(12.7mm) 28mm 롱(딥) 임팩트소켓입니다. 차량 서스펜션·하체의 깊은 자리 볼트에 씁니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/166345057" target="_blank" rel="noopener">임팩트소켓 롱 1/2인치 28mm — 22,350원 (쿠팡)</a></p>
+
+<h3>④ 트럭·중장비 큰 너트 → 임팩트소켓 3/4인치 33mm 대형</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch31/AZ00838793/main.jpg" alt="임팩트소켓 3/4인치 33mm 대형" style="max-width:100%;" /></p>
+<p>3/4인치(19mm) 대형 임팩트 렌치에 물려 쓰는 33mm 복스 소켓입니다. 트럭·버스 휠 너트, 중장비·산업 설비의 굵은 볼트에 맞습니다. 크롬몰리브덴스틸 소재입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9246323283" target="_blank" rel="noopener">임팩트소켓 3/4인치 33mm 대형 — 24,410원 (쿠팡)</a></p>
+
+<h3>⑤ 점화플러그 16mm → 스파크플러그 소켓 3/8인치 5/8인치</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch31/AZ00878789/main.jpg" alt="스파크플러그 소켓 3/8인치 5/8인치" style="max-width:100%;" /></p>
+<p>3/8인치(9.5mm) 렌치에 물려 쓰는 5/8인치(16mm) 점화플러그 전용 소켓입니다. 점화플러그를 감싸 고정하는 구조로 엔진 정비 때 플러그를 안전하게 풀고 조입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9879524655" target="_blank" rel="noopener">스파크플러그 소켓 3/8인치 5/8인치(16mm) — 26,530원 (쿠팡)</a></p>
+
+<h3>⑥ 점화플러그 21mm → 스파크플러그 소켓 3/8인치 21mm(13/16인치)</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch32/AZ00877841/main.jpg" alt="스파크플러그 소켓 3/8인치 21mm(13/16인치)" style="max-width:100%;" /></p>
+<p>3/8인치(9.5mm) 래칫·토크렌치에 물려 쓰는 21mm(13/16인치) 점화플러그 소켓입니다. 차종에 따라 플러그 육각부가 16mm 또는 21mm이므로 실측 후 골라야 합니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/282027765" target="_blank" rel="noopener">스파크플러그 소켓 3/8인치 21mm(13/16인치) — 17,470원 (쿠팡)</a></p>
+
+<h3>⑦ 머리가 뭉개진 볼트 → 스터드 리무버 소켓 1/2인치 12mm</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch30/AZ00839333/main.jpg" alt="스터드 리무버 소켓 1/2인치 12mm" style="max-width:100%;" /></p>
+<p>육각 머리가 망가진 볼트·스터드를 잡아서 풀어 주는 스터드 리무버 소켓입니다. 안쪽 나선 홈이 볼트 머리에 파고들어 남은 면을 물고 돌리므로, 드릴로 뚫기 전에 먼저 시도해 볼 수 있습니다. 1/2인치(12.7mm) 규격·12mm·모델 74L입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/291532709" target="_blank" rel="noopener">스터드 리무버 소켓 1/2인치 12mm 74L — 24,410원 (쿠팡)</a></p>
+
+<h3>⑧ 전자기기 작은 나사 → 정밀 드라이버 세트 34종</h3>
+<p><img src="https://bijko03.github.io/e3/coupang/batch28/AZ00784992/main.jpg" alt="정밀 드라이버 세트 34종" style="max-width:100%;" /></p>
+<p>육각·별·삼각·일자·십자 등 34종 비트를 갈아 끼우는 교체형 정밀 드라이버 세트입니다. 노트북·스마트폰 분해·수리, 안경·시계 나사 조임에 씁니다. 크롬바나듐강, Coms 제품입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/7263129805" target="_blank" rel="noopener">정밀 드라이버 세트 34종 교체형 — 21,090원 (쿠팡)</a></p>
+<p>기본 렌치 한 자루가 더 필요하면 <strong>몽키 스패너 T1 25cm</strong>(15,730원)도 있습니다. 입 벌림 폭을 조절해 규격이 다른 너트·파이프를 하나로 잡는 대형 조절 렌치입니다.</p>
+<p>· <a href="https://www.coupang.com/vp/products/9388952222" target="_blank" rel="noopener">몽키 스패너 T1 25cm 대형 조절 렌치 — 15,730원 (쿠팡)</a></p>
+
+<h2>4. 일반 저가형 vs 규격템 — 한눈에 비교</h2>
+<table>
+<thead>
+<tr><th>항목</th><th>일반 저가형</th><th>이 글의 규격템</th></tr>
+</thead>
+<tbody>
+<tr><td>휠 너트 소켓</td><td>규격 안 맞는 일반 소켓</td><td>1/2인치 21mm 임팩트소켓 (임팩트 전용)</td></tr>
+<tr><td>좁은 휠 홀</td><td>두꺼운 소켓이 걸림</td><td>12각 날씬형 롱 1/2인치 19mm</td></tr>
+<tr><td>깊은 너트</td><td>숏 소켓이 닿지 않음</td><td>롱(딥) 임팩트소켓 1/2인치 28mm</td></tr>
+<tr><td>대형 볼트</td><td>1/2인치로는 힘 부족</td><td>3/4인치 33mm 대형 임팩트소켓</td></tr>
+<tr><td>점화플러그</td><td>일반 소켓으로 헛돌아 머리 뭉갬</td><td>스파크플러그 전용 소켓 5/8(16mm)·13/16(21mm)</td></tr>
+<tr><td>뭉개진 볼트</td><td>드릴로 뚫는 수밖에 없음</td><td>스터드 리무버 소켓 1/2인치 12mm</td></tr>
+<tr><td>전자기기 수리</td><td>드라이버 1자루로 버팀</td><td>정밀 드라이버 34종(육각·별·삼각·일자·십자)</td></tr>
+<tr><td>기본 렌치</td><td>입이 고정된 스패너만</td><td>몽키 스패너 T1 25cm 조절식</td></tr>
+</tbody>
+</table>
+
+<h2>5. 쿠팡 직링크 모음 (2026-12-18 기준)</h2>
+<ul>
+<li><a href="https://www.coupang.com/vp/products/1662390594" target="_blank" rel="noopener">임팩트소켓 1/2인치 21mm 4NV-21</a> — 25,220원</li>
+<li><a href="https://www.coupang.com/vp/products/6029243090" target="_blank" rel="noopener">12각 날씬형 롱 임팩트소켓 1/2인치 19mm</a> — 18,210원</li>
+<li><a href="https://www.coupang.com/vp/products/166345057" target="_blank" rel="noopener">임팩트소켓 롱 1/2인치 28mm</a> — 22,350원</li>
+<li><a href="https://www.coupang.com/vp/products/9246323283" target="_blank" rel="noopener">임팩트소켓 3/4인치 33mm 대형</a> — 24,410원</li>
+<li><a href="https://www.coupang.com/vp/products/9879524655" target="_blank" rel="noopener">스파크플러그 소켓 3/8인치 5/8인치(16mm)</a> — 26,530원</li>
+<li><a href="https://www.coupang.com/vp/products/282027765" target="_blank" rel="noopener">스파크플러그 소켓 3/8인치 21mm(13/16인치)</a> — 17,470원</li>
+<li><a href="https://www.coupang.com/vp/products/291532709" target="_blank" rel="noopener">스터드 리무버 소켓 1/2인치 12mm 74L</a> — 24,410원</li>
+<li><a href="https://www.coupang.com/vp/products/7263129805" target="_blank" rel="noopener">정밀 드라이버 세트 34종 교체형</a> — 21,090원</li>
+<li><a href="https://www.coupang.com/vp/products/9388952222" target="_blank" rel="noopener">몽키 스패너 T1 25cm 대형 조절 렌치</a> — 15,730원</li>
+</ul>
+<p>모두 공급사에서 직접 보내는 위탁배송 상품이고 배송비는 무료입니다. 평균 2~3영업일 내 발송되며, 제주·도서산간은 추가 배송비가 붙을 수 있습니다. 가격은 2026-12-18 기준이므로 결제 전에 상품 페이지에서 실제 금액을 확인하세요.</p>
+
+<h2>6. 정비 일지·부품비도 장부로 — 무료 엑셀과 함께</h2>
+<p>공구와 부품은 쿠팡으로 해결하고, 차량 정비 내역·부품비·교체 주기는 아래 무료 도구로 기록해 두면 다음에 교체 시기를 놓치지 않습니다.</p>
+<ul>
+<li><a href="https://bijko03.github.io/ppyororong-studio/free/2027-business-dashboard-lite-KR.xlsx" target="_blank" rel="noopener">2027 가계부·손익 대시보드 무료 라이트판 (엑셀 .xlsx)</a> — 차량 정비·소모품 항목을 추가해 지출 자동 집계</li>
+<li><a href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">이쓰리 랩 스마트스토어 — 실무 엑셀·노션·2027 플래너·3D 도면</a></li>
+<li><a href="https://ctee.kr/item/store/126639" target="_blank" rel="noopener">2027 올인원 연간 일정표·손익 대시보드 (완성형)</a></li>
+<li><a href="https://bookk.co.kr/bookStore/6b20af0545f398d94f11a0ca" target="_blank" rel="noopener">부크크 1호 《라인은 조용히 늙는다》 — 9,900원</a></li>
+<li><a href="https://litt.ly/ppyororong" target="_blank" rel="noopener">리틀리 뾰로롱 — 전체 링크 모음 (쿠팡 큐레이션 포함)</a></li>
+</ul>
+
+<p><small>이 글은 2026-12-18 기준 쿠팡 승인 상품 정보(상품명·옵션·가격)를 바탕으로 작성했습니다. 가격과 구성은 판매처에서 바뀔 수 있습니다. 차량 부품 규격은 차종별로 다르므로 작업 전에 실물 치수와 차량 정비 매뉴얼을 확인하세요. 상품 설명은 판매 페이지의 상품정보제공고시를 확인하세요. 이 글은 AI의 도움을 받아 작성했습니다.</small></p>
